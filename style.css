@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    max-width: 100svw;
+    height: 100svh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+}
+nav ul li a{
+    color: white;
+}
+nav ul li a:hover{
+    color: gray;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin: 20px ;
+}
+main input{
+    padding: 20px;
+    width: 80%;
+    border: 1px solid #FF5722;
+    border-radius: 5px;
+}
+h2{
+    color: #FF5722;
+    padding: 20px;
+}
+
+.recipe{
+    display: flex;
+    align-items: center;
+}
+.recipe img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 30px;
+}
+.recipe-info{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+}
+hr{
+    background-color: #FF5722;
+    height: 1px;
+    width: 90%;
+    margin: 10px auto;
+}
+.ing{
+    color: gray;
+}
+.see{
+    color: #FF5722;
+}
+.see:hover{
+    color: #843219;
+    cursor: pointer;
+    font-weight: bold;
+}
+.ing span{
+    color: #2d2c2b;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+@media (max-width: 639px) {
+    .recipe{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .recipe-info{
+        margin: 0px 30px;
+    }
+
+}
